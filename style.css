@@ -1,0 +1,62 @@
+body {background: url(images10.jfif)no-repeat;
+    min-height: 70vh;
+    background-size: cover;
+    font-family: Arial, sans-serif;
+}
+
+form {
+    max-width: 300px;
+    margin: 0 auto;
+    padding: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 1em;
+}
+h2{text-align: center;
+padding-top: 4rem;
+color: white;}
+
+label {
+    margin-top: 1em;
+    display: block;
+    color: white;
+}
+
+input {
+    width: 90%;
+    padding: 0.5em;
+    margin-top: 0.5em;
+}
+
+input[type="submit"] {
+    background: #773c01;
+    color: white;
+    border-radius: 20px;
+    width: 80%;
+    cursor: pointer;
+    margin-left: 2rem;
+    text-align: center;;
+}
+
+input[type="cancel"] {
+    background: #773c01;
+    color: white;
+    border-radius:20px;
+    width: 75%;
+    cursor: pointer;
+    margin-left: 2rem;
+    text-align: center;
+}
+
+
+input[type="submit"]:hover
+ {
+    background: #e68404;
+}
+
+input[type="cancel"]:hover
+ {
+    background: #e68404;
+}
+
+ p{color: white ;
+display: inline-flexbox;}

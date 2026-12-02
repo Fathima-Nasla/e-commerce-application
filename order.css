@@ -1,0 +1,52 @@
+body{background: url(c1.jfif)no-repeat;
+background-size: cover;
+}
+
+.header h2{color: rgb(255, 255, 255);
+text-decoration: underline;
+margin-right: 95px;
+margin-top:20px}
+
+.container{width: 600px;
+    height: 400px;
+    background:url();
+background-position: center;
+background-size: cover;
+border-color: rgb(255, 255, 255);
+border-width: 3px;
+border-style: solid;
+display: flexbox;
+position: absolute;
+margin-left: 300px;}    
+
+.container input{margin-top: 2px;
+color: rgb(243, 238, 238);
+margin-left:10px;}
+
+.container p{color: white;
+font-size:bold;
+}
+
+ button{margin: 8px;
+background-color: rgb(231, 222, 208);
+color: black;
+cursor: pointer;}
+
+.pay-img img {display: block;
+ width: 130px;
+height: 95px;
+margin-left: 800px;
+margin-top: 75px;
+border-color: antiquewhite;
+border-style: solid;
+border-width: 2px;}
+
+button{background: #773c01;
+    color: white;
+    border-radius:20px;
+    width: 25%;
+    cursor: pointer;
+    margin-left: 2rem;
+    text-align: center;}
+
+button:hover{background: #e68404;}    
